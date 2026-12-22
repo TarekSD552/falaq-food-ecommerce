@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <!-- Left Bottle (Litchi) -->
+  <rect x="95" y="48" width="32" height="18" rx="4" fill="#111827"/>
+  <path d="M97 66 L125 66 L138 118 L138 232 Q138 244 126 244 L96 244 Q84 244 84 232 L84 118 Z" fill="#ea580c"/>
+  <rect x="92" y="138" width="38" height="58" rx="6" fill="#ffffff" opacity="0.95"/>
+  <rect x="96" y="144" width="30" height="10" rx="3" fill="#139a4b"/>
+  <!-- Right Bottle (Shorisha) -->
+  <rect x="173" y="48" width="32" height="18" rx="4" fill="#111827"/>
+  <path d="M175 66 L203 66 L216 118 L216 232 Q216 244 204 244 L174 244 Q162 244 162 232 L162 118 Z" fill="#f59e0b"/>
+  <rect x="170" y="138" width="38" height="58" rx="6" fill="#ffffff" opacity="0.95"/>
+  <rect x="174" y="144" width="30" height="10" rx="3" fill="#139a4b"/>
+</svg>

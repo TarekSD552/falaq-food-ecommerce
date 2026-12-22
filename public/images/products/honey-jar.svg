@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <rect x="125" y="44" width="50" height="22" rx="6" fill="#1f2937"/>
+  <path d="M128 66 L172 66 L192 125 L192 232 Q192 248 176 248 L124 248 Q108 248 108 232 L108 125 Z" fill="#d97706"/>
+  <path d="M118 135 L134 135 L134 232 L118 232 Z" fill="#fbbf24" opacity="0.45"/>
+  <rect x="118" y="138" width="64" height="72" rx="8" fill="#ffffff" opacity="0.95"/>
+  <rect x="124" y="146" width="52" height="14" rx="4" fill="#139a4b"/>
+  <text x="150" y="179" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400e">সুন্দরবন মধু</text>
+</svg>

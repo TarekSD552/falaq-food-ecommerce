@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="55%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#65a30d"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a16207"/>
+      <stop offset="50%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="800" height="300" fill="url(#sky)"/>
+  <!-- Lush green mustard field -->
+  <path d="M0 240 Q200 215 400 235 T800 225 L800 360 L0 360 Z" fill="url(#field)"/>
+  <!-- Mustard flower hints -->
+  <circle cx="80" cy="255" r="4" fill="#facc15" opacity="0.85"/>
+  <circle cx="140" cy="248" r="5" fill="#fde047" opacity="0.85"/>
+  <circle cx="210" cy="260" r="4" fill="#facc15" opacity="0.8"/>
+  <circle cx="310" cy="250" r="4" fill="#fde047" opacity="0.85"/>
+  <circle cx="520" cy="252" r="5" fill="#facc15" opacity="0.85"/>
+  <circle cx="640" cy="245" r="4" fill="#fde047" opacity="0.85"/>
+  <circle cx="720" cy="258" r="5" fill="#facc15" opacity="0.8"/>
+  <!-- Wooden Table -->
+  <rect x="0" y="340" width="800" height="110" fill="url(#wood)"/>
+  <rect x="0" y="340" width="800" height="6" fill="#d97706" opacity="0.4"/>
+
+  <!-- Honey Combo Box -->
+  <g transform="translate(85, 165)">
+    <rect x="0" y="0" width="125" height="185" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="0" y="0" width="125" height="40" rx="8" fill="#139a4b"/>
+    <text x="62" y="25" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">HONEY COMBO</text>
+    <rect x="14" y="55" width="97" height="112" rx="6" fill="#fef3c7"/>
+    <circle cx="62" cy="110" r="28" fill="#f59e0b" opacity="0.25"/>
+    <text x="62" y="114" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400e">4x 250g</text>
+  </g>
+
+  <!-- 4 Honey Bottles -->
+  <!-- Bottle 1: Light Golden -->
+  <g transform="translate(230, 195)">
+    <rect x="12" y="0" width="26" height="14" rx="3" fill="#1f2937"/>
+    <rect x="4" y="14" width="42" height="145" rx="14" fill="#fbbf24" stroke="#fef08a" stroke-width="2"/>
+    <rect x="10" y="55" width="30" height="48" rx="4" fill="#ffffff" opacity="0.9"/>
+    <rect x="14" y="65" width="22" height="6" rx="2" fill="#139a4b"/>
+  </g>
+  <!-- Bottle 2: Deep Amber -->
+  <g transform="translate(290, 195)">
+    <rect x="12" y="0" width="26" height="14" rx="3" fill="#1f2937"/>
+    <rect x="4" y="14" width="42" height="145" rx="14" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+    <rect x="10" y="55" width="30" height="48" rx="4" fill="#ffffff" opacity="0.9"/>
+    <rect x="14" y="65" width="22" height="6" rx="2" fill="#139a4b"/>
+  </g>
+  <!-- Bottle 3: Dark Kalojira -->
+  <g transform="translate(350, 195)">
+    <rect x="12" y="0" width="26" height="14" rx="3" fill="#1f2937"/>
+    <rect x="4" y="14" width="42" height="145" rx="14" fill="#78350f" stroke="#fcd34d" stroke-width="2"/>
+    <rect x="10" y="55" width="30" height="48" rx="4" fill="#ffffff" opacity="0.9"/>
+    <rect x="14" y="65" width="22" height="6" rx="2" fill="#139a4b"/>
+  </g>
+  <!-- Bottle 4: Forest Honey -->
+  <g transform="translate(410, 195)">
+    <rect x="12" y="0" width="26" height="14" rx="3" fill="#1f2937"/>
+    <rect x="4" y="14" width="42" height="145" rx="14" fill="#b45309" stroke="#fde68a" stroke-width="2"/>
+    <rect x="10" y="55" width="30" height="48" rx="4" fill="#ffffff" opacity="0.9"/>
+    <rect x="14" y="65" width="22" height="6" rx="2" fill="#139a4b"/>
+  </g>
+</svg>

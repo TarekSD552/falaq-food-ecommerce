@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../js/**/*.jsx';
+@source '../js/**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-brand: #139a4b;
+    --color-brand-dark: #0e7c3b;
+    --color-brand-light: #e8f5ee;
+    --color-mint-bg: #f1f8f4;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1f2937;
+    font-family: var(--font-sans);
+}
+
+@keyframes buyNowPulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 4px 14px rgba(19, 154, 75, 0.25);
+    }
+    50% {
+        transform: scale(1.018);
+        box-shadow: 0 8px 24px rgba(19, 154, 75, 0.45);
+    }
+}
+
+@keyframes buyNowShine {
+    0% {
+        transform: translateX(-140%) skewX(-20deg);
+    }
+    45%, 100% {
+        transform: translateX(260%) skewX(-20deg);
+    }
+}
+
+.animate-buy-now {
+    animation: buyNowPulse 2.2s ease-in-out infinite;
+}
+
+.animate-buy-now-shine {
+    animation: buyNowShine 2.6s ease-in-out infinite;
+}
