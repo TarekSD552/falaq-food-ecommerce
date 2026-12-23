@@ -1,0 +1,7 @@
+/node_modules
+/.git
+/tests
+/storage/*.key
+.env
+.env.backup
+.env.production
